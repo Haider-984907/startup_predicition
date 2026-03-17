@@ -1,4 +1,0 @@
-label encoding  taarget par apply kar ta ha (numeric ko alphbets ma convert kar na ka leya use hota ha )
-one hot ma kis specific  funcation ya feacture ka leya use hota ha  har aik ka leya aik alg sa colomn bana ga 
-
-baise error jab arha ho us waqat 
